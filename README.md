@@ -59,3 +59,10 @@ see [`dotenvx`](https://github.com/dotenvx/dotenvx) for extended usage guides.
 
 * alternatively, install with wget `wget -qO- https://dotenvx.sh/install.sh | sh`
 * make sure you are using `https`, not `http`. We do not redirect for trust reasons.
+
+## Release candidate routing
+
+Explicit Forge versions, including `?version=3.0.0-rc0`, are forwarded to
+`install.dotenvx.com/install.sh`. Deploy the matching Radar installer support
+before deploying this bridge. Unversioned requests and explicit 2.x requests
+continue to use the bundled stable installer.

@@ -111,7 +111,7 @@ helpers do
 
   def handle_dotenvx_install
     version = params["version"]
-    if version.is_a?(String) && version.match?(/\Av?(?:0\.4\.[0-9]+|(?:[3-9]|[1-9][0-9]+)\.[0-9]+\.[0-9]+)\z/)
+    if version.is_a?(String) && version.match?(/\Av?(?:0\.4\.[0-9]+|(?:[3-9]|[1-9][0-9]+)\.[0-9]+\.[0-9]+)(?:-(?:0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(?:\.(?:0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?\z/)
       return fetch_installer(version.delete_prefix("v"))
     end
 
