@@ -120,7 +120,7 @@ helpers do
 
   def fetch_installer(version)
     url = URI(INSTALLER_URL)
-    options = params.slice("directory", "build", "force", "os", "arch")
+    options = params.slice("directory", "build", "add", "remove", "force", "os", "arch")
     halt 400, "Invalid installer options" unless options.values.all? { |value| value.is_a?(String) }
 
     url.query = URI.encode_www_form(options.merge("version" => version))
