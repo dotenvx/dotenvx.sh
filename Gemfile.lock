@@ -14,11 +14,11 @@ GEM
     parser (3.3.4.2)
       ast (~> 2.4.1)
       racc
-    puma (6.6.1)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
-    rack (3.2.6)
-    rack-protection (4.2.1)
+    rack (3.2.9)
+    rack-protection (4.2.2)
       base64 (>= 0.1.0)
       logger (>= 1.6.0)
       rack (>= 3.0.0, < 4)
@@ -47,11 +47,11 @@ GEM
       rubocop (>= 1.48.1, < 2.0)
       rubocop-ast (>= 1.31.1, < 2.0)
     ruby-progressbar (1.13.0)
-    sinatra (4.2.1)
+    sinatra (4.2.2)
       logger (>= 1.6.0)
       mustermann (~> 3.0)
       rack (>= 3.0.0, < 4)
-      rack-protection (= 4.2.1)
+      rack-protection (= 4.2.2)
       rack-session (>= 2.0.0, < 3)
       tilt (~> 2.0)
     standard (1.40.0)
@@ -76,7 +76,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
-  puma (>= 6.4.3, < 7)
+  puma (>= 8.1.2)
   rackup
   rexml (>= 3.4.2)
   sinatra
@@ -84,4 +84,4 @@ DEPENDENCIES
   tmpdir
 
 BUNDLED WITH
-   2.5.11
+  4.0.18

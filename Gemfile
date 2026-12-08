@@ -1,7 +1,7 @@
 # Gemfile
 source "https://rubygems.org"
 
-gem "puma", ">= 6.4.3", "< 7"
+gem "puma", ">= 8.1.2"
 gem "rackup"
 gem "rexml", ">= 3.4.2"
 gem "sinatra"
